@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa de cruces principales - Argentina</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+ integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+<style>
+  #map { height: 95vh; width: 100%; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+ integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+  var map = L.map('map').setView([-38.4161, -63.6167], 4);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 18,
+    attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+  L.marker([-23.219, -67.058]).addTo(map)
+            .bindPopup("<b>Paso de Jama</b><br>Paso fronterizo<br><i>Purmamarca / Susques (Jujuy, AR) – San Pedro de Atacama (Antofagasta, CL)</i><br>Ruta AR: RN52<br>Transitabilidad: Todo el año; cierres por nieve");
+L.marker([-32.823, -70.045]).addTo(map)
+            .bindPopup("<b>Túnel Cristo Redentor / Paso Los Libertadores</b><br>Túnel/Paso fronterizo<br><i>Uspallata/Las Cuevas (Mendoza, AR) – Los Andes (CL)</i><br>Ruta AR: RN7<br>Transitabilidad: Todo el año; cierres invernales");
+L.marker([-22.102, -65.596]).addTo(map)
+            .bindPopup("<b>La Quiaca – Villazón</b><br>Puente fronterizo<br><i>La Quiaca (Jujuy, AR) – Villazón (Potosí, BO)</i><br>Ruta AR: RN9<br>Transitabilidad: Todo el año");
+L.marker([-27.389, -55.867]).addTo(map)
+            .bindPopup("<b>Posadas – Encarnación (Puente San Roque González)</b><br>Puente fronterizo<br><i>Posadas (Misiones, AR) – Encarnación (Itapúa, PY)</i><br>Ruta AR: RN12<br>Transitabilidad: Todo el año");
+L.marker([-25.61, -54.566]).addTo(map)
+            .bindPopup("<b>Puerto Iguazú – Foz do Iguaçu (Puente Tancredo Neves)</b><br>Puente fronterizo<br><i>Puerto Iguazú (Misiones, AR) – Foz do Iguaçu (BR)</i><br>Ruta AR: RN12<br>Transitabilidad: Todo el año");
+L.marker([-29.712, -57.086]).addTo(map)
+            .bindPopup("<b>Paso de los Libres – Uruguaiana (Puente Internacional)</b><br>Puente fronterizo<br><i>Paso de los Libres (Corrientes, AR) – Uruguaiana (BR)</i><br>Ruta AR: RN117<br>Transitabilidad: Todo el año");
+L.marker([-33.065, -58.291]).addTo(map)
+            .bindPopup("<b>Gualeguaychú – Fray Bentos (Puente Gral. San Martín)</b><br>Puente fronterizo<br><i>Gualeguaychú (Entre Ríos, AR) – Fray Bentos (UY)</i><br>Ruta AR: RN136<br>Transitabilidad: Todo el año");
+L.marker([-32.245, -58.049]).addTo(map)
+            .bindPopup("<b>Colón – Paysandú (Puente Gral. Artigas)</b><br>Puente fronterizo<br><i>Colón (Entre Ríos, AR) – Paysandú (UY)</i><br>Ruta AR: RN135<br>Transitabilidad: Todo el año");
+L.marker([-31.73, -60.525]).addTo(map)
+            .bindPopup("<b>Túnel Subfluvial Santa Fe – Paraná</b><br>Túnel (río)<br><i>Santa Fe (Santa Fe) – Paraná (Entre Ríos)</i><br>Ruta AR: RN168<br>Transitabilidad: Todo el año");
+L.marker([-32.828, -60.52]).addTo(map)
+            .bindPopup("<b>Puente Rosario – Victoria</b><br>Puente (río)<br><i>Rosario (Santa Fe) – Victoria (Entre Ríos)</i><br>Ruta AR: RN174<br>Transitabilidad: Todo el año");
+</script>
+</body>
+</html>
